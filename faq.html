@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Answers to common questions about RapidLoan applications, repayments, and accounts."
+    />
+    <title>RapidLoan | FAQ</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="faq-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="home.html">Home</a>
+          <a href="index.html#features">Benefits</a>
+          <a href="index.html#calculator">Calculator</a>
+          <a class="active" href="faq.html" aria-current="page">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="index.html#application-form">Apply Now</a>
+      </nav>
+    </header>
+
+    <main class="container faq-layout">
+      <section class="faq-heading">
+        <p class="eyebrow">Help center</p>
+        <h1>Frequently asked questions</h1>
+        <p>Find clear answers about applications, eligibility, repayments, and account access.</p>
+        <label class="faq-search" for="faqSearch">
+          <span class="sr-only">Search frequently asked questions</span>
+          <span aria-hidden="true">⌕</span>
+          <input
+            id="faqSearch"
+            type="search"
+            placeholder="Search questions"
+            autocomplete="off"
+          />
+        </label>
+      </section>
+
+      <section class="faq-content" aria-label="Frequently asked questions">
+        <div class="faq-category">
+          <p class="eyebrow">Applications</p>
+          <h2>Getting a loan</h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <details open data-keywords="approval decision quick fast application">
+            <summary>How quickly can I get approved?</summary>
+            <p>
+              Most applicants receive a decision within minutes. Once approved,
+              funds may arrive as soon as the same business day, depending on
+              your bank.
+            </p>
+          </details>
+          <details data-keywords="credit score eligibility excellent credit profile">
+            <summary>Do I need excellent credit?</summary>
+            <p>
+              No. We review more than just your credit score, including your
+              income and overall application details.
+            </p>
+          </details>
+          <details data-keywords="documents identity bank income requirements">
+            <summary>What documents will I need?</summary>
+            <p>
+              You may need a valid identity document, proof of income, and
+              recent bank details. Requirements can vary based on your location
+              and loan amount.
+            </p>
+          </details>
+          <details data-keywords="amount maximum minimum borrow eligibility">
+            <summary>How much can I borrow?</summary>
+            <p>
+              Available amounts depend on eligibility and currently range from
+              ₹1,000 to ₹25,000. Use the calculator to estimate a suitable
+              repayment plan.
+            </p>
+          </details>
+          <details data-keywords="repay early repayment prepayment interest">
+            <summary>Can I repay early?</summary>
+            <p>
+              Yes. Early repayment is allowed and may reduce the total interest
+              you pay, with no additional prepayment penalty.
+            </p>
+          </details>
+        </div>
+        <p id="faqMessage" class="faq-empty" aria-live="polite" hidden>
+          No questions match your search.
+        </p>
+      </section>
+
+      <aside class="faq-support">
+        <div>
+          <p class="eyebrow">Still have questions?</p>
+          <h2>We are here to help.</h2>
+        </div>
+        <a class="btn btn-primary" href="mailto:support@rapidloan.example">
+          Contact support
+        </a>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

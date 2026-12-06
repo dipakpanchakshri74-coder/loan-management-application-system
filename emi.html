@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Review your RapidLoan EMI amount, repayment schedule, and remaining balance."
+    />
+    <title>RapidLoan | EMI Schedule</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="emi-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="home.html">Home</a>
+          <a href="index.html#features">Benefits</a>
+          <a href="index.html#calculator">Calculator</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="index.html#application-form">Apply Now</a>
+      </nav>
+    </header>
+
+    <main class="container emi-layout">
+      <div class="emi-heading">
+        <div>
+          <p class="eyebrow">Repayment plan</p>
+          <h1>Monthly EMI</h1>
+        </div>
+        <a class="btn btn-secondary" href="payment-record.html">View payments</a>
+      </div>
+
+      <section class="emi-overview" aria-label="EMI overview">
+        <article class="emi-primary">
+          <p>Monthly payment</p>
+          <strong>₹1,250</strong>
+          <span>Due 08 Sep 2026</span>
+          <div class="emi-progress" aria-label="3 of 12 payments completed">
+            <span style="width: 25%"></span>
+          </div>
+          <div class="emi-progress-label">
+            <span>3 paid</span>
+            <span>12 total</span>
+          </div>
+        </article>
+
+        <div class="emi-details">
+          <article>
+            <p>Loan balance</p>
+            <strong>₹10,000</strong>
+          </article>
+          <article>
+            <p>Interest rate</p>
+            <strong>11.5% APR</strong>
+          </article>
+          <article>
+            <p>Payments remaining</p>
+            <strong>9 months</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="emi-schedule table-card" aria-labelledby="schedule-heading">
+        <div class="emi-toolbar">
+          <div>
+            <p class="eyebrow">Loan RL-10452</p>
+            <h2 id="schedule-heading">Upcoming schedule</h2>
+          </div>
+          <label class="emi-filter" for="emiStatus">
+            <span>Status</span>
+            <select id="emiStatus">
+              <option value="all">All payments</option>
+              <option value="scheduled">Scheduled</option>
+              <option value="paid">Paid</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="table-wrap">
+          <table id="emiTable">
+            <caption class="sr-only">RapidLoan EMI repayment schedule</caption>
+            <thead>
+              <tr>
+                <th scope="col">Due date</th>
+                <th scope="col">EMI</th>
+                <th scope="col">Principal</th>
+                <th scope="col">Interest</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-status="scheduled">
+                <td data-label="Due date"><strong>08 Sep 2026</strong></td>
+                <td data-label="EMI"><strong>₹1,250</strong></td>
+                <td data-label="Principal">₹1,154</td>
+                <td data-label="Interest">₹96</td>
+                <td data-label="Status"><span class="emi-scheduled">Scheduled</span></td>
+              </tr>
+              <tr data-status="scheduled">
+                <td data-label="Due date"><strong>08 Oct 2026</strong></td>
+                <td data-label="EMI"><strong>₹1,250</strong></td>
+                <td data-label="Principal">₹1,165</td>
+                <td data-label="Interest">₹85</td>
+                <td data-label="Status"><span class="emi-scheduled">Scheduled</span></td>
+              </tr>
+              <tr data-status="paid">
+                <td data-label="Due date"><strong>08 Aug 2026</strong></td>
+                <td data-label="EMI"><strong>₹1,250</strong></td>
+                <td data-label="Principal">₹1,143</td>
+                <td data-label="Interest">₹107</td>
+                <td data-label="Status">
+                  <span class="status-pill"><span aria-hidden="true">✓</span> Paid</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="emiFilterMessage" class="form-message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

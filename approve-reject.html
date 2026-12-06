@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Review pending loan applications and update their decision status."
+    />
+    <title>RapidLoan | Approvals</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="approvals-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="dashboard.html">Dashboard</a>
+          <a href="loen-management.html">Loans</a>
+          <a class="active" href="approve-reject.html" aria-current="page">Approvals</a>
+          <a href="payment-record.html">Payments</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="index.html#application-form">Apply Now</a>
+      </nav>
+    </header>
+
+    <main class="container approvals-layout">
+      <div class="approvals-heading">
+        <div>
+          <p class="eyebrow">Loan operations</p>
+          <h1>Review queue</h1>
+        </div>
+        <label class="approval-filter" for="approvalStatus">
+          <span>Status</span>
+          <select id="approvalStatus">
+            <option value="all">All applications</option>
+            <option value="pending">Pending</option>
+            <option value="approved">Approved</option>
+            <option value="rejected">Rejected</option>
+          </select>
+        </label>
+      </div>
+
+      <section class="approval-summary" aria-label="Application summary">
+        <article>
+          <p>Pending review</p>
+          <strong id="pendingCount">1</strong>
+        </article>
+        <article>
+          <p>Approved today</p>
+          <strong id="approvedCount">1</strong>
+        </article>
+        <article>
+          <p>Total in queue</p>
+          <strong id="queueCount">2</strong>
+        </article>
+      </section>
+
+      <section class="approval-list table-card" aria-labelledby="application-list">
+        <div class="table-heading">
+          <div>
+            <p class="eyebrow">Applications</p>
+            <h2 id="application-list">Recent submissions</h2>
+          </div>
+          <span class="record-count" id="visibleCount">2 applications</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Loan application review queue</caption>
+            <thead>
+              <tr>
+                <th scope="col">Applicant</th>
+                <th scope="col">Loan amount</th>
+                <th scope="col">Submitted</th>
+                <th scope="col">Status</th>
+                <th scope="col">Decision</th>
+              </tr>
+            </thead>
+            <tbody id="approvalRows">
+              <tr data-status="approved">
+                <td data-label="Applicant">
+                  <strong>Riya Sharma</strong>
+                  <span>riya@example.com</span>
+                </td>
+                <td data-label="Loan amount"><strong>₹15,000</strong></td>
+                <td data-label="Submitted">08 Sep 2026</td>
+                <td data-label="Status">
+                  <span class="status-pill approved-pill"><span aria-hidden="true">✓</span> Approved</span>
+                </td>
+                <td data-label="Decision">
+                  <button class="decision-button" type="button" disabled>Decided</button>
+                </td>
+              </tr>
+              <tr data-status="pending">
+                <td data-label="Applicant">
+                  <strong>Arun Verma</strong>
+                  <span>arun@example.com</span>
+                </td>
+                <td data-label="Loan amount"><strong>₹8,500</strong></td>
+                <td data-label="Submitted">08 Sep 2026</td>
+                <td data-label="Status">
+                  <span class="status-pill pending-pill"><span aria-hidden="true">•</span> Pending</span>
+                </td>
+                <td data-label="Decision">
+                  <div class="decision-actions">
+                    <button class="decision-button approve" type="button" data-action="approved">Approve</button>
+                    <button class="decision-button reject" type="button" data-action="rejected">Reject</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="approvalMessage" class="form-message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

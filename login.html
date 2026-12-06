@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sign in securely to your RapidLoan account."
+    />
+    <title>RapidLoan | Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="auth-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="home.html">Home</a>
+          <a href="index.html#features">Benefits</a>
+          <a href="index.html#calculator">Calculator</a>
+          <a href="index.html#faq">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="index.html#application-form">Apply Now</a>
+      </nav>
+    </header>
+
+    <main class="auth-layout container">
+      <section class="auth-intro" aria-labelledby="auth-heading">
+        <p class="eyebrow">Member portal</p>
+        <h1 id="auth-heading">Welcome back.</h1>
+        <p>
+          Sign in to review your application, track repayments, and manage
+          your loan.
+        </p>
+        <ul class="auth-benefits">
+          <li><span aria-hidden="true">✓</span> Track your application</li>
+          <li><span aria-hidden="true">✓</span> View payment schedule</li>
+          <li><span aria-hidden="true">✓</span> Update account details</li>
+        </ul>
+      </section>
+
+      <section class="auth-card" aria-labelledby="login-heading">
+        <div class="card-head">
+          <div>
+            <p class="card-kicker">Secure access</p>
+            <h2 id="login-heading">Sign in to your account</h2>
+          </div>
+          <span class="secure-label"><span aria-hidden="true">✓</span> SSL</span>
+        </div>
+        <form id="loginForm" class="hero-auth-form">
+          <label for="loginEmail">
+            Email address
+            <input
+              id="loginEmail"
+              type="email"
+              name="loginEmail"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
+          </label>
+          <div class="password-label">
+            <label for="loginPassword">Password</label>
+            <a href="#forgot-password">Forgot password?</a>
+          </div>
+          <input
+            id="loginPassword"
+            type="password"
+            name="loginPassword"
+            autocomplete="current-password"
+            placeholder="Enter your password"
+            minlength="6"
+            required
+          />
+          <label class="remember-option" for="remember">
+            <input id="remember" type="checkbox" name="remember" />
+            <span>Keep me signed in</span>
+          </label>
+          <button class="btn btn-primary login-button" type="submit">
+            <span>Sign in</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <p id="loginMessage" class="form-message" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">
+          New to RapidLoan?
+          <a href="index.html#application-form">Apply now</a>
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

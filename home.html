@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="RapidLoan offers simple, flexible borrowing and clear loan estimates."
+    />
+    <title>RapidLoan | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="home.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a class="active" href="home.html" aria-current="page">Home</a>
+          <a href="benefits.html">Benefits</a>
+          <a href="calculator.html">Calculator</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="apply.html">Apply Now</a>
+      </nav>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Trusted by 250k+ borrowers</p>
+          <h1>Fast, flexible borrowing for every goal.</h1>
+          <p class="lead">
+            Cover emergencies, education, travel, and everyday needs with
+            transparent terms and simple repayment plans.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="apply.html">Get Started</a>
+            <a class="btn btn-secondary" href="calculator.html">See Estimate</a>
+          </div>
+        </div>
+
+        <div class="hero-card auth-hero-card">
+          <div class="card-head">
+            <div>
+              <p class="card-kicker">Member portal</p>
+              <h2>Welcome back</h2>
+            </div>
+            <span class="secure-label">
+              <span aria-hidden="true">✓</span> Secure
+            </span>
+          </div>
+          <form id="loginForm" class="hero-auth-form">
+            <label for="loginEmail">
+              Email address
+              <input
+                id="loginEmail"
+                type="email"
+                name="loginEmail"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              />
+            </label>
+            <label for="loginPassword">
+              Password
+              <input
+                id="loginPassword"
+                type="password"
+                name="loginPassword"
+                autocomplete="current-password"
+                placeholder="Enter your password"
+                minlength="6"
+                required
+              />
+            </label>
+            <button class="btn btn-primary login-button" type="submit">
+              <span>Sign in</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <p id="loginMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="dashboard" class="container section dashboard-section" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Your dashboard</p>
+          <h2>Welcome to your loan workspace</h2>
+        </div>
+        <div class="dashboard-grid">
+          <article class="dashboard-card">
+            <p>Available balance</p>
+            <h3 class="dashboard-amount">₹75,000</h3>
+          </article>
+          <article class="dashboard-card">
+            <p>Active loan</p>
+            <h3 class="dashboard-amount">₹12,500</h3>
+          </article>
+          <article class="dashboard-card">
+            <p>Repayment status</p>
+            <h3 class="dashboard-amount status">On time</h3>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

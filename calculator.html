@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Estimate your RapidLoan monthly payment and total repayment cost."
+    />
+    <title>RapidLoan | Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="calculator-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="home.html">Home</a>
+          <a href="index.html#features">Benefits</a>
+          <a class="active" href="calculator.html" aria-current="page">Calculator</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="index.html#application-form">Apply Now</a>
+      </nav>
+    </header>
+
+    <main class="container calculator-layout">
+      <div class="calculator-heading">
+        <div>
+          <p class="eyebrow">Quick estimate</p>
+          <h1>Plan your repayment</h1>
+        </div>
+        <p>
+          Adjust the loan amount and repayment period to estimate a monthly
+          payment. This is a planning tool, not a credit offer.
+        </p>
+      </div>
+
+      <section class="calculator-card" aria-label="Loan payment calculator">
+        <div class="controls">
+          <label for="amount">
+            <span class="control-title">Loan amount</span>
+            <input
+              id="amount"
+              type="range"
+              min="1000"
+              max="25000"
+              step="500"
+              value="5000"
+              aria-describedby="amountValue"
+            />
+            <output id="amountValue" for="amount">₹5,000</output>
+          </label>
+          <label for="term">
+            <span class="control-title">Repayment term</span>
+            <input
+              id="term"
+              type="range"
+              min="6"
+              max="36"
+              step="1"
+              value="24"
+              aria-describedby="termValue"
+            />
+            <output id="termValue" for="term">24 months</output>
+          </label>
+
+          <div class="apr-display">
+            <span>Estimated APR</span>
+            <strong>11.5%</strong>
+          </div>
+        </div>
+
+        <div class="estimate" aria-live="polite">
+          <p>Estimated monthly payment</p>
+          <h2 id="monthlyPayment">₹236</h2>
+          <p id="summary">Fixed estimate for a 24-month term.</p>
+
+          <div class="estimate-breakdown">
+            <div>
+              <span>Principal</span>
+              <strong id="principalValue">₹5,000</strong>
+            </div>
+            <div>
+              <span>Estimated interest</span>
+              <strong id="interestValue">₹664</strong>
+            </div>
+            <div>
+              <span>Total repayment</span>
+              <strong id="totalValue">₹5,664</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="calculator-footer">
+        <p>
+          Your actual rate and payment may differ based on eligibility,
+          credit review, fees, and final loan terms.
+        </p>
+        <a class="btn btn-primary" href="index.html#application-form">
+          Check your eligibility
+        </a>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

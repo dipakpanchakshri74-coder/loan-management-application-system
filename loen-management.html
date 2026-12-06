@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Review, track, and manage your active and completed RapidLoan accounts."
+    />
+    <title>RapidLoan | Loan Management</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="loan-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="home.html">Home</a>
+          <a href="index.html#features">Benefits</a>
+          <a href="index.html#calculator">Calculator</a>
+          <a href="index.html#faq">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="index.html#application-form">Apply Now</a>
+      </nav>
+    </header>
+
+    <main class="container loan-layout">
+      <div class="loan-heading">
+        <div>
+          <p class="eyebrow">Account overview</p>
+          <h1>Loan management</h1>
+        </div>
+        <a class="btn btn-primary" href="index.html#application-form">
+          Apply for a loan
+        </a>
+      </div>
+
+      <section class="loan-summary" aria-label="Loan summary">
+        <article class="loan-stat">
+          <p>Active loans</p>
+          <strong>1</strong>
+          <span>Scheduled on time</span>
+        </article>
+        <article class="loan-stat">
+          <p>Total borrowed</p>
+          <strong>₹30,000</strong>
+          <span>Across 2 accounts</span>
+        </article>
+        <article class="loan-stat">
+          <p>Outstanding</p>
+          <strong>₹12,500</strong>
+          <span>From 1 active loan</span>
+        </article>
+      </section>
+
+      <section class="loan-records table-card" aria-labelledby="loan-record-heading">
+        <div class="loan-toolbar">
+          <div>
+            <p class="eyebrow">Your accounts</p>
+            <h2 id="loan-record-heading">Active and completed loans</h2>
+          </div>
+          <label class="loan-filter" for="loanStatus">
+            <span>Status</span>
+            <select id="loanStatus">
+              <option value="all">All loans</option>
+              <option value="active">Active</option>
+              <option value="closed">Closed</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="table-wrap">
+          <table id="loanTable">
+            <caption class="sr-only">RapidLoan active and completed loan accounts</caption>
+            <thead>
+              <tr>
+                <th scope="col">Loan ID</th>
+                <th scope="col">Principal</th>
+                <th scope="col">Outstanding</th>
+                <th scope="col">Tenure</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-status="active">
+                <td data-label="Loan ID">
+                  <strong>RL-10452</strong>
+                  <span>Personal loan</span>
+                </td>
+                <td data-label="Principal"><strong>₹20,000</strong></td>
+                <td data-label="Outstanding"><strong>₹12,500</strong></td>
+                <td data-label="Tenure">24 months</td>
+                <td data-label="Status">
+                  <span class="status-pill"><span aria-hidden="true">•</span> Active</span>
+                </td>
+              </tr>
+              <tr data-status="closed">
+                <td data-label="Loan ID">
+                  <strong>RL-10411</strong>
+                  <span>Personal loan</span>
+                </td>
+                <td data-label="Principal"><strong>₹10,000</strong></td>
+                <td data-label="Outstanding"><strong>₹0</strong></td>
+                <td data-label="Tenure">12 months</td>
+                <td data-label="Status">
+                  <span class="closed-pill">Closed</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="loanFilterMessage" class="form-message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

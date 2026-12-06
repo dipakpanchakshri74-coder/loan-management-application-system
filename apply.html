@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Submit a secure RapidLoan application in a few simple steps."
+    />
+    <title>RapidLoan | Apply</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="apply-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="home.html">Home</a>
+          <a href="benefits.html">Benefits</a>
+          <a href="calculator.html">Calculator</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="dashboard.html">Dashboard</a>
+      </nav>
+    </header>
+
+    <main class="container apply-layout">
+      <section class="apply-heading" aria-labelledby="apply-heading">
+        <p class="eyebrow">Secure application</p>
+        <h1 id="apply-heading">Tell us about your loan.</h1>
+        <p>
+          Complete the form to submit your request for review. Fields marked
+          required must be provided.
+        </p>
+        <ol class="apply-steps" aria-label="Application progress">
+          <li class="active"><span>1</span> Personal details</li>
+          <li><span>2</span> Proof documents</li>
+          <li><span>3</span> Bank details</li>
+        </ol>
+      </section>
+
+      <section class="apply-card" aria-labelledby="application-form-heading">
+        <div class="apply-card-heading">
+          <div>
+            <p class="card-kicker">Application form</p>
+            <h2 id="application-form-heading">Loan request</h2>
+          </div>
+          <span class="secure-label"><span aria-hidden="true">✓</span> Secure</span>
+        </div>
+
+        <form id="loanForm" class="apply-form">
+          <fieldset>
+            <legend>Personal details</legend>
+            <div class="form-grid">
+              <label for="fullName">
+                Full name *
+                <input
+                  id="fullName"
+                  type="text"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </label>
+              <label for="email">
+                Email address *
+                <input
+                  id="email"
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </label>
+              <label for="phone">
+                Phone number *
+                <input
+                  id="phone"
+                  type="tel"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="+91 00000 00000"
+                  required
+                />
+              </label>
+              <label for="loanAmount">
+                Loan amount (₹) *
+                <input
+                  id="loanAmount"
+                  type="number"
+                  name="amount"
+                  min="1000"
+                  max="25000"
+                  step="500"
+                  placeholder="5000"
+                  required
+                />
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Proof documents</legend>
+            <div class="form-grid">
+              <label for="idProof">
+                ID proof
+                <input
+                  id="idProof"
+                  type="file"
+                  name="idProof"
+                  accept=".pdf,.jpg,.jpeg,.png"
+                />
+              </label>
+              <label for="addressProof">
+                Address proof
+                <input
+                  id="addressProof"
+                  type="file"
+                  name="addressProof"
+                  accept=".pdf,.jpg,.jpeg,.png"
+                />
+              </label>
+              <label for="incomeProof">
+                Income proof
+                <input
+                  id="incomeProof"
+                  type="file"
+                  name="incomeProof"
+                  accept=".pdf,.jpg,.jpeg,.png"
+                />
+              </label>
+              <label for="reason">
+                Loan purpose
+                <textarea
+                  id="reason"
+                  name="reason"
+                  rows="3"
+                  placeholder="Tell us how you plan to use the funds"
+                ></textarea>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Bank details</legend>
+            <div class="form-grid">
+              <label for="bankName">
+                Bank name
+                <input
+                  id="bankName"
+                  type="text"
+                  name="bankName"
+                  autocomplete="organization"
+                  placeholder="Enter bank name"
+                />
+              </label>
+              <label for="accountHolder">
+                Account holder
+                <input
+                  id="accountHolder"
+                  type="text"
+                  name="accountHolder"
+                  autocomplete="name"
+                  placeholder="Enter account holder name"
+                />
+              </label>
+              <label for="accountNumber">
+                Account number
+                <input
+                  id="accountNumber"
+                  type="password"
+                  name="accountNumber"
+                  autocomplete="off"
+                  inputmode="numeric"
+                  placeholder="Enter account number"
+                />
+              </label>
+              <label for="ifsc">
+                IFSC code
+                <input
+                  id="ifsc"
+                  type="text"
+                  name="ifsc"
+                  placeholder="SBIN0001234"
+                  pattern="[A-Za-z]{4}0[A-Za-z0-9]{6}"
+                />
+              </label>
+            </div>
+          </fieldset>
+
+          <label class="apply-consent" for="consent">
+            <input id="consent" type="checkbox" name="consent" required />
+            <span>
+              I confirm that the information provided is accurate and consent to
+              verification.
+            </span>
+          </label>
+
+          <button class="btn btn-primary login-button" type="submit">
+            <span>Submit application</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+
+        <div id="loanReceipt" class="receipt-card" hidden>
+          <p class="eyebrow">Application received</p>
+          <h3>Loan receipt</h3>
+          <div class="receipt-grid">
+            <div>
+              <span>Applicant</span>
+              <strong id="receiptName">-</strong>
+            </div>
+            <div>
+              <span>Loan amount</span>
+              <strong id="receiptAmount">-</strong>
+            </div>
+            <div>
+              <span>Reference</span>
+              <strong id="receiptReference">-</strong>
+            </div>
+            <div>
+              <span>Status</span>
+              <strong>Pending review</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

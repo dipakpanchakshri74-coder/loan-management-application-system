@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="View and download your RapidLoan payment history."
+    />
+    <title>RapidLoan | Payment Record</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="payment-page">
+    <header class="auth-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="home.html">Home</a>
+          <a href="index.html#features">Benefits</a>
+          <a href="index.html#calculator">Calculator</a>
+          <a href="index.html#faq">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="index.html#application-form">Apply Now</a>
+      </nav>
+    </header>
+
+    <main class="container payment-layout">
+      <div class="payment-heading">
+        <div>
+          <p class="eyebrow">Account activity</p>
+          <h1>Payment record</h1>
+        </div>
+        <button class="btn btn-secondary" type="button" id="downloadPayments">
+          Download record
+        </button>
+      </div>
+
+      <section class="payment-summary" aria-label="Payment summary">
+        <article class="payment-stat">
+          <p>Next payment</p>
+          <strong>₹1,250</strong>
+          <span>Due 08 Sep 2026</span>
+        </article>
+        <article class="payment-stat">
+          <p>Total paid</p>
+          <strong>₹2,500</strong>
+          <span>2 completed payments</span>
+        </article>
+        <article class="payment-stat">
+          <p>Remaining balance</p>
+          <strong>₹10,000</strong>
+          <span>8 payments remaining</span>
+        </article>
+      </section>
+
+      <section class="page-card table-card" aria-labelledby="recent-payments">
+        <div class="table-heading">
+          <div>
+            <p class="eyebrow">Payment history</p>
+            <h2 id="recent-payments">Recent payments</h2>
+          </div>
+          <span class="record-count">2 transactions</span>
+        </div>
+
+        <div class="table-wrap">
+          <table id="paymentTable">
+            <caption class="sr-only">
+              Recent RapidLoan payment transactions
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Payment</th>
+                <th scope="col">Method</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Date">
+                  <strong>08 Aug 2026</strong>
+                  <span>10:24 AM</span>
+                </td>
+                <td data-label="Payment"><strong>₹1,250</strong></td>
+                <td data-label="Method">Bank transfer</td>
+                <td data-label="Status">
+                  <span class="status-pill"><span aria-hidden="true">✓</span> Paid</span>
+                </td>
+              </tr>
+              <tr>
+                <td data-label="Date">
+                  <strong>07 Jul 2026</strong>
+                  <span>09:42 AM</span>
+                </td>
+                <td data-label="Payment"><strong>₹1,250</strong></td>
+                <td data-label="Method">Bank transfer</td>
+                <td data-label="Status">
+                  <span class="status-pill"><span aria-hidden="true">✓</span> Paid</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

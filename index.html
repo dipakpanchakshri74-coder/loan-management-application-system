@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RapidLoan | Fast, Flexible Borrowing</title>
+    <meta
+      name="description"
+      content="Fast approval, transparent rates, and flexible repayment options for everyday loan needs."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="RapidLoan home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RapidLoan</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="active" href="index.html" aria-current="page">Home</a>
+          <a href="#features">Benefits</a>
+          <a href="#calculator">Calculator</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <a class="btn btn-dark nav-apply" href="#application-form">Apply Now</a>
+      </nav>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Trusted by 250k+ borrowers</p>
+          <h1>Get the cash you need in minutes.</h1>
+          <p class="lead">
+            Fast approval, clear terms, and flexible repayment plans designed
+            for real life.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#application-form">Get Started</a>
+            <a class="btn btn-secondary" href="#calculator">See Your Estimate</a>
+          </div>
+          <ul class="trust-list">
+            <li><span aria-hidden="true">✓</span> Same-day decisions</li>
+            <li><span aria-hidden="true">✓</span> No hidden fees</li>
+            <li><span aria-hidden="true">✓</span> Secure and encrypted</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Example loan offer">
+          <div class="card-head">
+            <div>
+              <p class="card-kicker">Instant offer</p>
+              <h2>Loan summary</h2>
+            </div>
+            <span class="secure-label"><span aria-hidden="true">✓</span> Active</span>
+          </div>
+          <p class="offer-label">You could qualify for</p>
+          <div class="amount">₹25,000</div>
+          <p class="offer-copy">From 8.9% APR with no hidden fees.</p>
+          <div class="mini-stats">
+            <div>
+              <strong>2 min</strong>
+              <span>Approval time</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Support</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats-section container" aria-label="Customer statistics">
+        <div class="stat-card">
+          <strong>4.9/5</strong>
+          <span>Customer rating</span>
+        </div>
+        <div class="stat-card">
+          <strong>95%</strong>
+          <span>Approved in 24 hours</span>
+        </div>
+        <div class="stat-card">
+          <strong>₹2.1B</strong>
+          <span>Disbursed last year</span>
+        </div>
+      </section>
+
+      <section id="features" class="container section">
+        <div class="section-heading">
+          <p class="eyebrow">Why borrowers choose us</p>
+          <h2>Simple borrowing, built around your goals.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">01</span>
+            <h3>Fast Funding</h3>
+            <p>Receive funds in your account as soon as the same business day.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">02</span>
+            <h3>Flexible Terms</h3>
+            <p>Choose repayment periods that fit your income and lifestyle.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">03</span>
+            <h3>Transparent Rates</h3>
+            <p>No surprises, no hidden charges, and clear repayment schedules.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="calculator" class="container section calculator-section">
+        <div class="section-heading">
+          <p class="eyebrow">Quick estimate</p>
+          <h2>See what your monthly payment could look like.</h2>
+        </div>
+        <div class="calculator-card">
+          <div class="controls">
+            <label for="amount">
+              Loan amount
+              <input
+                id="amount"
+                type="range"
+                min="1000"
+                max="25000"
+                step="500"
+                value="5000"
+                aria-describedby="amountValue"
+              />
+              <span id="amountValue">₹5,000</span>
+            </label>
+            <label for="term">
+              Term (months)
+              <input
+                id="term"
+                type="range"
+                min="6"
+                max="36"
+                step="1"
+                value="24"
+                aria-describedby="termValue"
+              />
+              <span id="termValue">24 months</span>
+            </label>
+          </div>
+          <div class="estimate" aria-live="polite">
+            <p>Estimated monthly payment</p>
+            <h3 id="monthlyPayment">₹0</h3>
+            <p id="summary">Based on a fixed APR of 11.5%.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="container section faq-section">
+        <div class="section-heading">
+          <p class="eyebrow">Frequently asked</p>
+          <h2>Everything you need to know before you borrow.</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>How quickly can I get approved?</summary>
+            <p>Most applicants receive a decision in minutes and funds the same day.</p>
+          </details>
+          <details>
+            <summary>Do I need excellent credit?</summary>
+            <p>We review more than just your score, so qualified borrowers with different profiles can apply.</p>
+          </details>
+          <details>
+            <summary>Can I repay early?</summary>
+            <p>Yes. Early repayment is allowed and may reduce the total interest you pay.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>Ready to move forward?</h3>
+          <p>Apply in minutes and get the financial support you need.</p>
+        </div>
+        <a class="btn btn-primary" href="#application-form">Start Your Application</a>
+      </div>
+
+      <div id="application-form" class="container form-card">
+        <h3>Application form</h3>
+        <form id="loanForm">
+          <div class="form-grid">
+            <label for="fullName">
+              Full name
+              <input id="fullName" type="text" name="name" autocomplete="name" placeholder="Enter your name" required />
+            </label>
+            <label for="email">
+              Email
+              <input id="email" type="email" name="email" autocomplete="email" placeholder="Enter your email" required />
+            </label>
+            <label for="phone">
+              Phone
+              <input id="phone" type="tel" name="phone" autocomplete="tel" placeholder="Enter your phone" required />
+            </label>
+            <label for="loanAmount">
+              Loan amount (₹)
+              <input id="loanAmount" type="number" name="amount" min="1000" step="500" placeholder="5000" required />
+            </label>
+          </div>
+          <label for="reason">
+            Why do you need the loan?
+            <textarea id="reason" name="reason" rows="4" placeholder="Tell us a little about your plans"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Submit Application</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
